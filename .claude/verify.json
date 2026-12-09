@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "bash scripts/copy-lint.sh",
+    "bash scripts/windows-choke-points.sh",
+    "bash scripts/windows-choke-points-fixtures.sh",
+    "bash scripts/windows-packages.sh",
+    "bash scripts/windows-packages-fixtures.sh"
+  ],
+  "timeout_minutes": 10
+}
